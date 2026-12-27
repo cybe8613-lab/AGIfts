@@ -1,0 +1,20 @@
+# base64-текстура головы. Можно не заполнять: возьмётся голова из руки при /aggifts place
+texture: ''
+
+case-command: 'cases give %player% winter'
+case-amount: 3
+
+hologram-height: 2.2
+hologram:
+  - '<bold><blue>ИВЕНТ НОВЫЙ ГОД</blue></bold>'
+  - ''
+  - '<white>Собери <aqua><bold>подарки</bold></aqua> на спавне'
+  - '<white>и получи <aqua><bold>3 Новогодних Кейса</bold></aqua>'
+  - ''
+  - '<gray>Открыть кейс можно <gold>в любое время'
+
+messages:
+  found: '<green>Ты нашёл подарок! <gray>(%found%/3)'
+  already: '<yellow>Этот подарок ты уже нашёл. <gray>(%found%/3)'
+  done: '<yellow>Ты уже собрал все подарки!'
+  broadcast: '<aqua>Игрок %player% собрал все 3 подарка и получил 3 зимних кейса! <yellow>Ты тоже получай.'
