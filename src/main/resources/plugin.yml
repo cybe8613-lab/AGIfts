@@ -1,0 +1,11 @@
+name: AgGifts
+version: '1.0'
+main: ru.ag.gifts.AgGifts
+api-version: '1.21'
+commands:
+  aggifts:
+    usage: /aggifts <place 1|2|3 | remove 1|2|3 | reset ник|all>
+    permission: aggifts.admin
+permissions:
+  aggifts.admin:
+    default: op
